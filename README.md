@@ -17,6 +17,7 @@
 
 ### Back-end
 <p>
+  <img align="center" alt="C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
   <img align="center" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
   <img align="center" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
   <img align="center" alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
@@ -35,4 +36,9 @@
 
 ## 📊 Estatísticas do GitHub
 
-![alejandrescobar GitHub stats](https://github-readme-stats.vercel.app/api?username=alejandrescobar&show_icons=true&theme=dracula)
+<p>
+  <img alt="Streak" src="https://streak-stats.demolab.com/?user=alejandrescobar&theme=dracula">
+</p>
+<p>
+  <img alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alejandrescobar&layout=compact&theme=dracula">
+</p>
